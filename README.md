@@ -8,3 +8,19 @@ Developed as part of my MSc IT studies at Kumaun University, Nova is a virtual a
 
 ### 🔬 Research Interest
 This project explores the integration of AI tools in daily academic workflows, particularly focused on automating information retrieval via Wikipedia and Python automation.
+
+## Research Context
+
+Nova AI explores a core challenge in real-time AI systems: 
+maintaining statistical and computational reliability under 
+continuous, noisy sensory input. The multi-threaded signal-slot 
+architecture ensures concurrent voice recognition and UI rendering 
+remain stable without race conditions — a practical exercise in 
+designing systems that must perform robustly outside idealized 
+conditions.
+
+**Key technical challenges addressed:**
+- Concurrent processing: background voice thread + UI thread 
+  synchronized via PyQt5 signals
+- Real-time responsiveness: sub-second response to voice commands
+- Noise robustness: reliable recognition under ambient noise conditions
